@@ -1,0 +1,24 @@
+name: Dang tin tuan
+on:
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/publish-weekly.py
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+      - name: Commit neu co bai den han
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git -c user.name="news-bot" -c user.email="info@apoliq.com" commit -m "Dang bai kiem nghiem den han."
+          git push

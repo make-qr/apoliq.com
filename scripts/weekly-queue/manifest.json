@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "kiem-nghiem-mat-ong-hmf-do-am-duong-c4",
+    "title": "Kiểm nghiệm mật ong: HMF, độ ẩm và đường C4 trước khi vào siêu thị",
+    "date": "2026-12-07",
+    "description": "Mật ong vào siêu thị thường cần phiếu HMF, độ ẩm và đường C4. Chốt mục đích phiếu và cách gửi mẫu để khỏi bị trả lô.",
+    "lead": "Siêu thị và nhà phân phối thường hỏi phiếu kiểm nghiệm trước khi nhận mật ong. Ba nhóm chỉ tiêu hay gặp là HMF, độ ẩm và đường C4 — mỗi nhóm trả lời một câu hỏi khác nhau.",
+    "tag": "Thực phẩm"
+  },
+  {
+    "slug": "kiem-nghiem-nuoc-mam-histamine-dam",
+    "title": "Kiểm nghiệm nước mắm: histamine, đạm và muối",
+    "date": "2026-12-14",
+    "description": "Nước mắm cần chốt histamine, đạm tổng hoặc đạm axit amin, và muối trước khi công bố hoặc giao siêu thị.",
+    "lead": "Nước mắm truyền thống và nước mắm pha không dùng chung một bảng chỉ tiêu. Histamine gắn với cá nguyên liệu, còn đạm và muối gắn với chất lượng và cách ghi nhãn.",
+    "tag": "Thực phẩm"
+  },
+  {
+    "slug": "doc-phieu-kiem-nghiem-lod-loq",
+    "title": "Đọc phiếu kiểm nghiệm: LOD, LOQ và kết quả nhỏ hơn giới hạn",
+    "date": "2026-12-21",
+    "description": "Kết quả KPH hoặc nhỏ hơn LOD không có nghĩa là bằng không. Đọc đơn vị, phương pháp và mã mẫu trước khi đưa phiếu vào hồ sơ.",
+    "lead": "Phiếu kiểm nghiệm chỉ đúng mẫu đã gửi, đúng phương pháp đã ghi. Dòng kết quả có dấu nhỏ hơn hoặc chữ không phát hiện cần được đọc cùng giới hạn của phép thử.",
+    "tag": "Hướng dẫn"
+  },
+  {
+    "slug": "bao-quan-mau-vi-sinh-khi-gui-lab",
+    "title": "Bảo quản mẫu vi sinh khi gửi lab: lạnh, thời gian và dụng cụ",
+    "date": "2026-12-28",
+    "description": "Mẫu vi sinh để ấm, quá ngày hoặc đựng chai không sạch dễ bị lab từ chối. Cách giữ lạnh và ghi nhãn trước khi gửi.",
+    "lead": "Chỉ tiêu vi sinh phản ánh mẫu tại thời điểm lab bắt đầu phân tích. Để mẫu ngoài nắng hoặc trong thùng đã hết đá làm số liệu không còn đại diện cho lô.",
+    "tag": "Gửi mẫu"
+  },
+  {
+    "slug": "kiem-nghiem-sua-vi-sinh-aflatoxin-m1",
+    "title": "Kiểm nghiệm sữa: vi sinh và aflatoxin M1",
+    "date": "2027-01-04",
+    "description": "Sữa tươi, sữa thanh trùng và sữa bột không chung một gói vi sinh. Aflatoxin M1 là chỉ tiêu riêng khi cần kiểm nguyên liệu sữa.",
+    "lead": "Nhà máy sữa và cơ sở pha chế cần tách hai câu hỏi: lô có bị nhiễm vi sinh trong quá trình vắt, bảo quản, đóng gói hay không, và nguyên liệu có aflatoxin M1 từ thức ăn chăn nuôi hay không.",
+    "tag": "Thực phẩm"
+  },
+  {
+    "slug": "kiem-nghiem-gia-vi-bot-aflatoxin",
+    "title": "Kiểm nghiệm gia vị dạng bột: aflatoxin, vi sinh và tạp chất",
+    "date": "2027-01-11",
+    "description": "Ớt bột, tiêu, hạt điều vị và gia vị trộn dễ gặp aflatoxin, vi sinh và tạp chất lạ. Lấy mẫu cả lô, không chỉ lớp mặt bao.",
+    "lead": "Gia vị bột hút ẩm, diện tích bề mặt lớn và thường nhập theo bao lớn. Ba rủi ro hay khiến lô bị giữ là aflatoxin, vi sinh và tạp chất nhìn thấy hoặc không nhìn thấy.",
+    "tag": "Thực phẩm"
+  },
+  {
+    "slug": "kiem-nghiem-tra-do-uong-pha-san",
+    "title": "Kiểm nghiệm trà và đồ uống pha sẵn: khác nước đóng chai chỗ nào",
+    "date": "2027-01-18",
+    "description": "Trà đóng chai, trà sữa và nước pha sẵn không dùng bộ chỉ tiêu của nước khoáng. Cần chốt đường, acid, bảo quản và vi sinh.",
+    "lead": "Nước đóng chai và đồ uống có công thức là hai hồ sơ khác nhau. Trà, trà sữa, nước trái cây pha sẵn có đường, acid, hương và đôi khi sữa, nên bộ chỉ tiêu và cách bảo quản mẫu cũng khác.",
+    "tag": "Đồ uống"
+  },
+  {
+    "slug": "kiem-nghiem-bao-bi-giay-tiep-xuc-thuc-pham",
+    "title": "Kiểm nghiệm bao bì giấy tiếp xúc thực phẩm trước khi công bố",
+    "date": "2027-01-25",
+    "description": "Hộp giấy, túi giấy và khăn giấy bọc thực phẩm cần phiếu thôi nhiễm của đúng lớp tiếp xúc thực phẩm, không dùng phiếu của bao nhựa.",
+    "lead": "Bao bì giấy chạm thực phẩm được đánh giá theo vật liệu giấy và mực in, không theo bộ chỉ tiêu của nhựa. Phiếu của hộp nhựa không thay cho phiếu của hộp giấy.",
+    "tag": "Bao bì"
+  }
+]
