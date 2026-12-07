@@ -1,5 +1,25 @@
 [
   {
+    "slug": "du-thao-luat-an-toan-thuc-pham-sua-doi",
+    "title": "Dự thảo Luật An toàn thực phẩm sửa đổi: ba cách đưa sản phẩm ra thị trường",
+    "description": "Dự thảo Luật An toàn thực phẩm sửa đổi, bản 15/09/2026, chưa thông qua. Ba lối công bố, phiếu thử nghiệm phải kết luận đạt hay không đạt, và ai trả phí lấy mẫu.",
+    "lead": "Bộ Y tế đang chủ trì Dự thảo Luật An toàn thực phẩm sửa đổi, bản cập nhật ngày 15/09/2026. Trạng thái trên cổng dự thảo là chưa thông qua. Doanh nghiệp chưa đổi hồ sơ công bố theo bản này.",
+    "tag": "Pháp lý",
+    "date": "07/12/2026",
+    "hero": "../images/tin-tuc/du-thao-luat-an-toan-thuc-pham-sua-doi-hero.jpg",
+    "inline": "../images/tin-tuc/du-thao-luat-an-toan-thuc-pham-sua-doi-inline.jpg"
+  },
+  {
+    "slug": "kiem-nghiem-mat-ong-hmf-do-am-duong-c4",
+    "title": "Kiểm nghiệm mật ong: HMF, độ ẩm và đường C4 trước khi vào siêu thị",
+    "description": "Mật ong vào siêu thị thường cần phiếu HMF, độ ẩm và đường C4. Chốt mục đích phiếu và cách gửi mẫu để khỏi bị trả lô.",
+    "lead": "Siêu thị và nhà phân phối thường hỏi phiếu kiểm nghiệm trước khi nhận mật ong. Ba nhóm chỉ tiêu hay gặp là HMF, độ ẩm và đường C4 — mỗi nhóm trả lời một câu hỏi khác nhau.",
+    "tag": "Thực phẩm",
+    "date": "07/12/2026",
+    "hero": "../images/tin-tuc/kiem-nghiem-mat-ong-hmf-do-am-duong-c4-hero.jpg",
+    "inline": "../images/tin-tuc/kiem-nghiem-mat-ong-hmf-do-am-duong-c4-inline.jpg"
+  },
+  {
     "slug": "cach-chup-man-hinh-tren-windows",
     "title": "Cách chụp màn hình trên Windows",
     "description": "Cách chụp màn hình trên Windows bằng Win + Shift + S. Kèm ảnh, video và https://take-a-screenshot.one/.",
